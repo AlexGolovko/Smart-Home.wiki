@@ -1,4 +1,4 @@
-# Smart Home 
+# IoT Attempt Two
 ## Chapter One
 
 * The main Idea: send an SOS message in Telegram when temperature, humidity, smoke or/and fire is not normal.  
