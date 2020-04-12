@@ -13,5 +13,6 @@ Facade stores data in mongodb and check the received message on the alarm level 
 
 ## Steps
 ### Controller
-* used micropython and Pycharm [micro plugin](https://github.com/vlasovskikh/intellij-micropython)
+* used [micropython](https://docs.micropython.org/en/latest/esp32/quickref.html#pins-and-gpio) and [Pycharm micro plugin](https://github.com/vlasovskikh/intellij-micropython)
 * [Pins configuration](http://medesign.seas.upenn.edu/index.php/Guides/ESP32-pins)
+*
