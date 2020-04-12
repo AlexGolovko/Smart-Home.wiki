@@ -10,3 +10,7 @@
 Esp32 measures and sends data to CloudMqtt broker with time measuring.  
 The first microservice subscribes to the topics and receive in a callback data from the cloud MQTT broker. Names him "Subscriber". Collected data pack in JSON and sends to the second microservice, names him "Facade".  
 Facade stores data in mongodb and check the received message on the alarm level of temperature, humidity, smoke, and fire. If any data higher than then alarm level then an SOS message send in Telegram with all measured fields.
+
+## Steps
+### Controller
+* used micropython and Pycharm [micro plugin](https://github.com/vlasovskikh/intellij-micropython)
